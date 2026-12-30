@@ -1,4 +1,3 @@
-
 # 🎓 Smart Campus – School Management Platform
 
 ## 📌 Overview
@@ -75,6 +74,9 @@ By integrating Google Workspace services, the platform automates administrative 
 
 Watch the video below to discover Smart Campus, explore its main features, and see how teachers and students interact with the platform.
 
-https://github.com/sana7867/Smart-Campus-School-Management-System/blob/main/video-project-g-apps-script_N1RN0fTC.mp4
+
+https://github.com/user-attachments/assets/19cccd4e-ab53-4205-9bf1-4e58c8a7c0dd
+
+
 
 **Developed with:** Google Apps Script, JavaScript, HTML, CSS, and Google Workspace.
