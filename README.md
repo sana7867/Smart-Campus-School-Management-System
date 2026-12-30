@@ -75,12 +75,6 @@ By integrating Google Workspace services, the platform automates administrative 
 
 Watch the video below to discover Smart Campus, explore its main features, and see how teachers and students interact with the platform.
 
-[▶️ Watch the Smart Campus Demo](https://github.com/sana7867/Smart-Campus-School-Management-System/blob/main/video-project-g-apps-script_N1RN0fTC.mp4)
-
-**Direct video link:**
-
-https://github.com/sana7867/Smart-Campus-School-Management-System/raw/refs/heads/main/video-project-g-apps-script_N1RN0fTC.mp4
-
----
+https://github.com/sana7867/Smart-Campus-School-Management-System/blob/main/video-project-g-apps-script_N1RN0fTC.mp4
 
 **Developed with:** Google Apps Script, JavaScript, HTML, CSS, and Google Workspace.
